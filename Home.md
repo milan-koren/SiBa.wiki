@@ -5,6 +5,6 @@ The source directory is not modified.
 
 To prevent accidental overwriting of files and directories, it is advisable to place a blank file called "input.siba" in the input directory and a blank file named "output.siba" in the output directory. The program distinguishes the input and output directory by the presence of these files.
 
-![SiBa](http://github.com/milan-koren/SiBa/blob/master/images/siba.jpg)
+![siba](https://user-images.githubusercontent.com/39456327/51625866-92a17900-1f3e-11e9-9c50-fc72d3dd7a05.jpg)
 
 Build in Qt Creator 4.7.0
